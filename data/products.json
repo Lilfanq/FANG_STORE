@@ -1,0 +1,8 @@
+[
+  {"id":"shadow-hoodie","title":"Shadow Hoodie","price":79.00,"image":"https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80","tag":"hoodie"},
+  {"id":"mist-jacket","title":"Mist Jacket","price":129.00,"image":"https://images.unsplash.com/photo-1541099649106-5a1a1f8c9f9b?auto=format&fit=crop&w=800&q=80","tag":"jacket"},
+  {"id":"nocturne-tees","title":"Nocturne Tee","price":39.00,"image":"https://images.unsplash.com/photo-1551854838-9b3a1b6f7f4a?auto=format&fit=crop&w=800&q=80","tag":"tee"},
+  {"id":"void-cargo","title":"Void Cargo Pants","price":89.00,"image":"https://images.unsplash.com/photo-1541099649107-3f5c1b8d2b3d?auto=format&fit=crop&w=800&q=80","tag":"pants"},
+  {"id":"eclipse-cap","title":"Eclipse Cap","price":29.00,"image":"https://images.unsplash.com/photo-1520975912363-3a9a0e0b2c3a?auto=format&fit=crop&w=800&q=80","tag":"cap"},
+  {"id":"abyss-sneaker","title":"Abyss Sneaker","price":149.00,"image":"https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?auto=format&fit=crop&w=800&q=80","tag":"sneaker"}
+]
