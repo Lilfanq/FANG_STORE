@@ -5,7 +5,7 @@ import { sendError, sendMethodNotAllowed } from '../../../lib/api'
 import { serializeAuthCookie, signAuthToken } from '../../../lib/auth'
 
 const loginSchema = z.object({
-  email: z.string().email(),
+  email: z.string().trim().email().transform((value) => value.toLowerCase()),
   password: z.string().min(1)
 })
 

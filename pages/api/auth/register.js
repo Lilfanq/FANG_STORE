@@ -6,8 +6,8 @@ import { serializeAuthCookie, signAuthToken } from '../../../lib/auth'
 import { sendWelcomeEmail } from '../../../lib/email'
 
 const registerSchema = z.object({
-  email: z.string().email(),
-  fullName: z.string().min(2),
+  email: z.string().trim().email().transform((value) => value.toLowerCase()),
+  fullName: z.string().trim().min(2),
   password: z.string().min(8)
 })
 

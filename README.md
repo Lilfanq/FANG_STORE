@@ -137,3 +137,9 @@ Template Next.js + Tailwind cho cửa hàng phong cách hip-hop, streetwear vớ
 - Cần đăng nhập bằng account admin seed:
   - `admin@fang.local` / `Admin@123456`
 - Sau khi login, vào lại `/admin`.
+
+### 4) Login vẫn báo `Invalid credentials`
+- Thử nhập email thường, không có khoảng trắng: `admin@fang.local`.
+- Đảm bảo đã seed đúng database app đang dùng:
+  - `npm run db:seed`
+- Nếu đang chạy dev server từ trước, restart lại server để nạp biến môi trường mới nhất.
