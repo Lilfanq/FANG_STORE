@@ -15,6 +15,7 @@ export default function Header(){
   const [showSearch, setShowSearch] = useState(false)
   const [searchQuery, setSearchQuery] = useState('')
   const [showAccount, setShowAccount] = useState(false)
+  const [showMobileMenu, setShowMobileMenu] = useState(false)
   const searchInputRef = useRef(null)
   const closeTimerRef = useRef(null)
   const categoryItems = ['TOPS', 'BOTTOMS', 'HOODIES', 'SUITS', 'PANTS', 'SHOES', 'BAGS']
@@ -257,8 +258,20 @@ export default function Header(){
   return (
     <>
       <header className={`nav-bar ${hidden ? 'nav-hidden' : 'nav-visible'}`} style={{ backgroundColor: isAtTop ? 'rgba(0, 0, 0, 0.5)' : 'rgba(255, 255, 255, 0.7)' }}>
-        <div className="max-w-full mx-auto flex items-center justify-between px-6 h-20 relative">
-          <div className="flex items-center space-x-4">
+        <div className="max-w-full mx-auto flex items-center justify-between px-4 md:px-6 h-16 md:h-20 relative">
+          <button
+            type="button"
+            className="md:hidden mobile-menu-button"
+            aria-label="Open navigation menu"
+            aria-expanded={showMobileMenu}
+            onClick={() => setShowMobileMenu((value) => !value)}
+          >
+            <span />
+            <span />
+            <span />
+          </button>
+
+          <div className="hidden md:flex items-center space-x-4">
             <div className="relative" onMouseEnter={() => openMenu('featured')} onMouseLeave={closeMenu}>
               <Link href="/featured" className={`header-link ${isAtTop ? 'text-white' : 'text-black'}`}>FEATURED</Link>
               {open === 'featured' && (
@@ -442,13 +455,36 @@ export default function Header(){
 
           <Link href="/" className={`brand text-2xl md:text-3xl font-bold absolute left-1/2 transform -translate-x-1/2 cursor-pointer hover:opacity-80 transition ${isAtTop ? 'text-white' : 'text-black'}`}>FANG</Link>
 
-          <div className="flex items-center space-x-4 ml-auto">
+          <div className="hidden md:flex items-center space-x-4 ml-auto">
             <button onClick={() => setShowSearch(!showSearch)} className={`header-item ${isAtTop ? 'text-white' : 'text-black'}`}>SEARCH</button>
             <button onClick={handleAccountClick} className={`header-item ${isAtTop ? 'text-white' : 'text-black'}`}>ACCOUNT</button>
             <Link href="/cart" className={`header-item ${isAtTop ? 'text-white' : 'text-black'}`}>BAG</Link>
           </div>
+
+          <button
+            type="button"
+            onClick={() => setShowSearch((value) => !value)}
+            className={`md:hidden mobile-icon-button ${isAtTop ? 'text-white' : 'text-black'}`}
+            aria-label="Search"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="6" />
+              <path d="M16 16l4 4" />
+            </svg>
+          </button>
         </div>
       </header>
+
+      {showMobileMenu && (
+        <nav className="mobile-nav-menu md:hidden" aria-label="Mobile navigation">
+          <Link href="/featured" onClick={() => setShowMobileMenu(false)}>FEATURED</Link>
+          <Link href="/collections" onClick={() => setShowMobileMenu(false)}>COLLECTIONS</Link>
+          <Link href="/mens" onClick={() => setShowMobileMenu(false)}>MENS</Link>
+          <Link href="/womens" onClick={() => setShowMobileMenu(false)}>WOMENS</Link>
+          <button type="button" onClick={() => { setShowMobileMenu(false); handleAccountClick() }}>ACCOUNT</button>
+          <Link href="/cart" onClick={() => setShowMobileMenu(false)}>BAG</Link>
+        </nav>
+      )}
 
       {/* Search Overlay */}
       {showSearch && (

@@ -83,7 +83,7 @@ export default function LookbookCarousel(){
             style={{ transform: `translateX(-${scroll}px)`, gap: '12px' }}
           >
             {loopedLookbook.map((item, idx) => (
-              <div key={`${item.id}-${idx}`} className="flex-shrink-0 w-1/2 overflow-hidden bg-black" style={{ height: '576px' }}>
+              <div key={`${item.id}-${idx}`} className="lookbook-item flex-shrink-0 w-[85vw] md:w-1/2 overflow-hidden bg-black">
                 <img 
                   src={item.image} 
                   alt={item.title}

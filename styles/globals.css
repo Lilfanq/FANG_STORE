@@ -137,6 +137,104 @@ body {
 .hero-root { min-height: calc(100vh - 6rem); }
 .hero-word { color: rgba(230,230,230,0.98); text-shadow: 0 12px 40px rgba(0,0,0,0.75); }
 
+.mobile-menu-button {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: inherit;
+}
+
+.mobile-menu-button span {
+  display: block;
+  width: 20px;
+  height: 1.5px;
+  background: currentColor;
+}
+
+.mobile-icon-button {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-nav-menu {
+  position: fixed;
+  z-index: 49;
+  top: 64px;
+  left: 0;
+  right: 0;
+  max-height: calc(100vh - 64px);
+  overflow-y: auto;
+  background: rgba(10, 10, 10, 0.96);
+  border-top: 1px solid rgba(255,255,255,0.12);
+  padding: 12px 20px 18px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.mobile-nav-menu a,
+.mobile-nav-menu button {
+  min-height: 48px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  color: #e5e5e5;
+  font-family: 'Pirata One', cursive;
+  font-size: 18px;
+  letter-spacing: 0.12em;
+  text-align: left;
+}
+
+.lookbook-item {
+  height: 420px;
+}
+
+@media (min-width: 768px) {
+  .lookbook-item {
+    height: 576px;
+  }
+}
+
+@media (max-width: 767px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  .hero-root {
+    min-height: calc(100svh - 64px);
+  }
+
+  .brand {
+    font-size: 1.25rem;
+  }
+
+  .hero-root img {
+    object-position: center;
+  }
+
+  .mobile-nav-menu {
+    box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+  }
+
+  input,
+  select,
+  button,
+  textarea {
+    font-size: 16px;
+  }
+
+  footer {
+    text-align: center;
+  }
+}
+
 /* Category tabs with blur color effect */
 .category-tabs {
   background: rgba(80, 80, 80, 0.4);
