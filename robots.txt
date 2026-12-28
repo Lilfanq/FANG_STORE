@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lilfanq.github.io/FANG_STORE/sitemap.xml
