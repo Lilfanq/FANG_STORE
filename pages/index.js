@@ -7,7 +7,7 @@ import Footer from '../components/Footer'
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col">
-      <div className="pt-16 md:pt-20" />
+      <div className="h-16 md:h-20" aria-hidden="true" />
 
       <Hero />
       <FeaturedSection />

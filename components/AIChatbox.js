@@ -64,12 +64,12 @@ export default function AIChatbox() {
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
-        className="fixed bottom-6 right-6 z-[9998] bg-black text-white px-4 py-3 text-xs tracking-[0.2em] hover:opacity-90"
+        className="fixed bottom-4 right-3 md:bottom-6 md:right-6 z-[9998] min-h-11 bg-black text-white px-3 md:px-4 py-3 text-xs tracking-[0.16em] md:tracking-[0.2em] hover:opacity-90"
       >
         {open ? 'CLOSE FANQ' : 'ASK FANQ'}
       </button>
       {open && (
-        <div className="fixed bottom-20 right-6 z-[9998] w-[360px] max-w-[calc(100vw-24px)] border border-black/20 bg-white shadow-2xl">
+        <div className="fixed bottom-16 left-3 right-3 md:left-auto md:right-6 z-[9998] w-auto md:w-[360px] md:max-w-[calc(100vw-24px)] max-h-[calc(100dvh-96px)] border border-black/20 bg-white shadow-2xl">
           <div className="px-4 py-3 border-b border-black/10 text-xs tracking-[0.22em] bg-black text-white">FANQ AI STYLISH</div>
           <div className="h-72 overflow-auto px-3 py-3 space-y-2 bg-[#f3f4f6]">
             {messages.map((message, idx) => (

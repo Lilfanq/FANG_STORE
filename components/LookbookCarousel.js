@@ -57,7 +57,7 @@ export default function LookbookCarousel(){
   }, [isHovering, isBoomerang, scroll])
 
   return (
-    <section className="bg-black text-white py-20 px-6 md:px-12">
+    <section className="bg-black text-white py-12 md:py-20 px-4 md:px-12">
       <style>{`
         @keyframes boomerang {
           0% { opacity: 1; }
@@ -69,7 +69,7 @@ export default function LookbookCarousel(){
         }
       `}</style>
       <div className="max-w-full">
-        <h2 className="text-3xl md:text-4xl font-light text-center mb-12 tracking-widest">LOOKBOOK</h2>
+        <h2 className="text-2xl md:text-4xl font-light text-center mb-8 md:mb-12 tracking-widest">LOOKBOOK</h2>
         <div 
           ref={containerRef}
           className="relative overflow-hidden"

@@ -11,10 +11,10 @@ export default function FeaturedSection(){
   }
 
   return (
-    <section className="bg-white text-black py-20 px-6 md:px-12 lg:px-16">
+    <section className="bg-white text-black py-12 md:py-20 px-4 md:px-12 lg:px-16">
       <div className="max-w-full">
-        <h2 className="text-3xl md:text-4xl font-light text-center mb-12 md:mb-16 tracking-widest">FEATURED</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 lg:gap-12">
+        <h2 className="text-2xl md:text-4xl font-light text-center mb-8 md:mb-16 tracking-widest">FEATURED</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-8 lg:gap-12">
           {featured.map(item=> (
             <div key={item.id} className="flex flex-col items-center">
               <Link href="/products" className="group relative overflow-hidden block w-full mb-6">

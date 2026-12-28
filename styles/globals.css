@@ -193,7 +193,7 @@ body {
 }
 
 .lookbook-item {
-  height: 420px;
+  height: clamp(280px, 52svh, 420px);
 }
 
 @media (min-width: 768px) {
@@ -232,6 +232,14 @@ body {
 
   footer {
     text-align: center;
+  }
+
+  .shop-hero-btn {
+    min-width: 132px;
+  }
+
+  .hero-root {
+    height: calc(100dvh - 64px);
   }
 }
 
