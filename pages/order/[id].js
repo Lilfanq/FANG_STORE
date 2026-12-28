@@ -6,6 +6,17 @@ function money(cents) {
   return `$ ${(cents / 100).toFixed(2)}`
 }
 
+export function getStaticPaths() {
+  return {
+    paths: [],
+    fallback: false
+  }
+}
+
+export function getStaticProps() {
+  return { props: {} }
+}
+
 export default function OrderDetailPage() {
   const router = useRouter()
   const { id } = router.query

@@ -632,6 +632,17 @@ const productDatabase = {
   }
 }
 
+export function getStaticPaths() {
+  return {
+    paths: Object.keys(productDatabase).map((id) => ({ params: { id } })),
+    fallback: false
+  }
+}
+
+export function getStaticProps() {
+  return { props: {} }
+}
+
 export default function ProductPage() {
   const router = useRouter()
   const { id } = router.query
